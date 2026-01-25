@@ -6,10 +6,10 @@ layout: homepage
 
 I am a second year Bioengineering student @ University of California, Riverside. 
 
-## Research Interests
+## Current and Future Coursework
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+- **Current:** MATH046, PHYS040A, CHEM001B, BIOL005A
+- **Future:** PHYS040B, CHEM001C, BIOL005B, TBD
 
 ## News
 
